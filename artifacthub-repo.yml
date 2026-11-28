@@ -1,0 +1,5 @@
+# Artifact Hub repository metadata (container images kind): oci://quay.io/onegtmlab/gtm-tool-finder
+# repositoryID is filled in from the Artifact Hub control panel once the repository is listed.
+owners:
+  - name: OneGTMLab
+    email: account@onegtmlab.dev
